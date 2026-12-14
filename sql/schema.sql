@@ -1,7 +1,4 @@
--- ============================================================
--- Schema and sample data for the System Administration database
--- Run this file ONCE before creating the procedures.
--- ============================================================
+--RUN ONLY ONCE
 
 CREATE TABLE servers(
     server_id NUMBER(8) PRIMARY KEY,
