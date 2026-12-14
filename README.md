@@ -1,6 +1,6 @@
-# System Administration Database (Oracle PL/SQL)
+# Systems Administration Database (Oracle PL/SQL)
 
-A school database project built in **Oracle APEX** (SQL Workshop). It models a small
+A school project built in **Oracle APEX** (SQL Workshop). It models a small
 infrastructure: servers, the services running on them, backups, the admins who handle
 incidents, and the incidents themselves. On top of the tables there are **8 PL/SQL
 stored procedures** that validate, report, update and delete data.
